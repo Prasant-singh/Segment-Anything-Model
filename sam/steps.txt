@@ -1,0 +1,1 @@
+download the model provided in the sam.py file and then update its location and run it
